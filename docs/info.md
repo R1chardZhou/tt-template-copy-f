@@ -9,12 +9,25 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+This project implements a seven-segment display
+controller using combinational logic.
+
+When the STEP button is released, the display
+shows the digit 6. When the STEP button is pressed,
+the display shows the digit 7.
+
+The circuit uses logic gates to control the
+seven segments according to the input signal.
+No sequential logic or memory is required.
 
 ## How to test
 
-Explain how to use your project
+1. Start the Wokwi simulation.
+2. Select the manual clock mode.
+3. Release the STEP button. The display should show 6.
+4. Press and hold STEP. The display should show 7.
+5. Release STEP. The display should return to 6.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+A common-cathode seven-segment display.
